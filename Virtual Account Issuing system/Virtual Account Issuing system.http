@@ -1,0 +1,6 @@
+@Virtual_Account_Issuing_system_HostAddress = http://localhost:5155
+
+GET {{Virtual_Account_Issuing_system_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
