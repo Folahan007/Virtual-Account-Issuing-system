@@ -27,6 +27,7 @@ namespace Virtual_Account_Issuing_system.API.Controllers
             return Response(result);
         }
 
+        [Authorize(Roles = "SuperAdmin")]
         [HttpPost("generate-virtual-account")]
         public async Task<IActionResult> CreateVirtualAccount(CreateVirtualAccountRequestModel request)
         {
