@@ -19,7 +19,7 @@ namespace Virtual_Account_Issuing_system.API.Controllers
             this.accountService = accountService;
         }
 
-        [Authorize(Roles = "SuperAdmin")]
+        [Authorize]
         [HttpPost("get-virtual-account")]
         public async Task<IActionResult> GetVirtualAccount([FromBody] VirtualAccountRequestModel request)
         {
